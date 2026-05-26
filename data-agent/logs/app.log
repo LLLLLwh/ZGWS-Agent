@@ -1,0 +1,77 @@
+2026-05-12 15:35:30.203 | INFO     | request_id - 1d6fa885-3573-424e-9a00-297fc1dc4d8f | app.service.meta_knowledge_service:build:151 - 加载配置文件
+2026-05-12 15:35:30.640 | INFO     | request_id - 9bc43b4b-48bf-4f9c-a587-3b018f3b5691 | app.service.meta_knowledge_service:build:156 - 保存表信息到meta数据库
+2026-05-12 15:35:56.571 | INFO     | request_id - be54ccde-c5bc-423c-8784-970019a1bc13 | app.service.meta_knowledge_service:build:159 - 为字段信息建立向量索引
+2026-05-12 15:35:58.734 | INFO     | request_id - 44cea576-8edf-46dc-8e9e-dfb35b4865d6 | app.service.meta_knowledge_service:build:163 - 为字段取值建立全文索引
+2026-05-12 15:36:29.950 | INFO     | request_id - 9d36da81-8906-4e01-8f67-10a2ac8d7571 | app.service.meta_knowledge_service:build:151 - 加载配置文件
+2026-05-12 15:36:30.079 | INFO     | request_id - 4dd1b735-2ce8-4aed-b57a-4358ace13101 | app.service.meta_knowledge_service:build:156 - 保存表信息到meta数据库
+2026-05-12 15:36:46.526 | INFO     | request_id - 66605eff-7774-4100-bde6-e2f761e53b3a | app.service.meta_knowledge_service:build:159 - 为字段信息建立向量索引
+2026-05-12 15:36:46.669 | INFO     | request_id - b580bd33-1d9f-47df-85d0-8bb6544edd6e | app.service.meta_knowledge_service:build:163 - 为字段取值建立全文索引
+2026-05-12 15:38:47.079 | INFO     | request_id - 3d24b342-1672-4900-a928-9dd4911fcad3 | app.service.meta_knowledge_service:build:151 - 加载配置文件
+2026-05-12 15:38:47.176 | INFO     | request_id - 00190849-a6cb-4ce1-9f05-8ca388fffafb | app.service.meta_knowledge_service:build:156 - 保存表信息到meta数据库
+2026-05-12 15:39:11.099 | INFO     | request_id - 2b17c17a-17d2-4c76-b6ef-8ae40e79a6dc | app.service.meta_knowledge_service:build:159 - 为字段信息建立向量索引
+2026-05-12 15:39:11.322 | INFO     | request_id - c1e4bf34-9631-4d1a-a724-9ca1d5e81441 | app.service.meta_knowledge_service:build:163 - 为字段取值建立全文索引
+2026-05-12 17:12:18.494 | INFO     | request_id - eca2079f-eea4-4b61-93e4-082a76cd7140 | app.service.meta_knowledge_service:MetaKnowledgeService:242 - 构建元数据知识库完成
+2026-05-12 17:12:20.605 | INFO     | request_id - 1c41931e-b2a7-4923-bd59-014b38e52f22 | app.service.meta_knowledge_service:build:220 - 加载配置文件
+2026-05-12 17:12:21.051 | INFO     | request_id - 642b673e-d55a-412b-a308-07304b9e5870 | app.service.meta_knowledge_service:build:225 - 保存表信息到meta数据库
+2026-05-12 17:12:41.429 | INFO     | request_id - 691693aa-cd1d-4ea0-9102-1d45322df547 | app.service.meta_knowledge_service:build:228 - 为字段信息建立向量索引
+2026-05-12 17:12:42.064 | INFO     | request_id - d0e83516-b27c-475d-8f87-ef5edfea8d55 | app.service.meta_knowledge_service:build:232 - 为字段取值建立全文索引
+2026-05-12 17:12:42.096 | INFO     | request_id - 61542c94-747b-477b-913a-c303a44d51a8 | app.service.meta_knowledge_service:build:237 - 保存指标信息到meta数据库
+2026-05-12 17:12:43.740 | INFO     | request_id - 649fb749-63cb-443e-a468-6803dc0046d7 | app.service.meta_knowledge_service:build:240 - 为指标信息建立向量索引
+2026-05-18 13:28:44.640 | INFO     | request_id - a93d5e6d-5e03-4e0a-a414-197ef1728b03 | app.agent.nodes.extract_keywords:extract_keywords:38 - 提取的关键词为：['统计各地区的销售总额', '地区', '统计', '销售总额']
+2026-05-18 13:28:53.091 | INFO     | request_id - a93d5e6d-5e03-4e0a-a414-197ef1728b03 | app.agent.nodes.recall_value:recall_value:39 - 召回的字段取值：[]
+2026-05-18 13:31:34.856 | INFO     | request_id - fc253e95-c256-4e9b-94b1-6232c915115a | app.agent.nodes.extract_keywords:extract_keywords:38 - 提取的关键词为：['统计', '地区', '销售总额', '统计各地区的销售总额']
+2026-05-18 13:31:38.876 | INFO     | request_id - fc253e95-c256-4e9b-94b1-6232c915115a | app.agent.nodes.recall_value:recall_value:39 - 召回的字段取值：[]
+2026-05-18 13:31:40.436 | INFO     | request_id - fc253e95-c256-4e9b-94b1-6232c915115a | app.agent.nodes.recall_column:recall_column:43 - 找到的字段信息：['fact_order.order_quantity', 'fact_order.order_amount', 'dim_region.region_name', 'dim_region.province', 'dim_region.country']
+2026-05-18 13:31:40.972 | INFO     | request_id - fc253e95-c256-4e9b-94b1-6232c915115a | app.agent.nodes.recall_metric:recall_metric:43 - 找到的指标信息：['GMV', 'AOV']
+2026-05-18 13:31:41.551 | INFO     | request_id - fc253e95-c256-4e9b-94b1-6232c915115a | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:113 - 合并检索信息完成:表信息['fact_order', 'dim_region']，指标信息['GMV', 'AOV']
+2026-05-18 13:31:42.903 | INFO     | request_id - fc253e95-c256-4e9b-94b1-6232c915115a | app.agent.nodes.filter_metric:filter_metric:37 - 过滤后的表信息：['GMV']
+2026-05-18 13:31:44.347 | INFO     | request_id - fc253e95-c256-4e9b-94b1-6232c915115a | app.agent.nodes.filter_table:filter_table:45 - 过滤后的表信息：['fact_order', 'dim_region']
+2026-05-18 13:31:44.365 | INFO     | request_id - fc253e95-c256-4e9b-94b1-6232c915115a | app.agent.nodes.add_extra_context:add_extra_context:30 - 额外上下文信息：数据库信息-{'dialect': 'mysql', 'version': '8.0.46'} 日期信息-{'date': '2026-05-18', 'weekday': 'Monday', 'quarter': 'Q2'}
+2026-05-18 13:31:46.864 | INFO     | request_id - fc253e95-c256-4e9b-94b1-6232c915115a | app.agent.nodes.generate_sql:generate_sql:37 - 生成的SQL: SELECT d.region_name AS 地区, SUM(f.order_amount) AS 销售总额 FROM fact_order f JOIN dim_region d ON f.region_id = d.region_id GROUP BY d.region_name
+2026-05-18 13:31:46.882 | INFO     | request_id - fc253e95-c256-4e9b-94b1-6232c915115a | app.agent.nodes.validate_sql:validate_sql:20 - SQL验证成功: SELECT d.region_name AS 地区, SUM(f.order_amount) AS 销售总额 FROM fact_order f JOIN dim_region d ON f.region_id = d.region_id GROUP BY d.region_name
+2026-05-18 13:31:46.891 | INFO     | request_id - fc253e95-c256-4e9b-94b1-6232c915115a | app.agent.nodes.execute_sql:execute_sql:20 - 执行SQL结果: [{'地区': '华南', '销售总额': 70202.0}, {'地区': '华东', '销售总额': 107373.0}, {'地区': '华北', '销售总额': 41099.5}, {'地区': '西南', '销售总额': 31528.0}, {'地区': '华中', '销售总额': 28957.0}]
+2026-05-18 13:46:18.151 | INFO     | request_id - bc1cf9bd-931d-4616-acd4-c4aaac1379e9 | app.agent.nodes.extract_keywords:extract_keywords:38 - 提取的关键词为：['统计', '销售总额', '统计各地区的销售总额', '地区']
+2026-05-18 13:46:22.792 | INFO     | request_id - bc1cf9bd-931d-4616-acd4-c4aaac1379e9 | app.agent.nodes.recall_column:recall_column:43 - 找到的字段信息：['fact_order.order_amount', 'fact_order.order_quantity', 'dim_region.region_name', 'dim_region.province', 'dim_region.country']
+2026-05-18 13:46:23.288 | INFO     | request_id - bc1cf9bd-931d-4616-acd4-c4aaac1379e9 | app.agent.nodes.recall_metric:recall_metric:43 - 找到的指标信息：['GMV', 'AOV']
+2026-05-18 13:46:24.081 | INFO     | request_id - bc1cf9bd-931d-4616-acd4-c4aaac1379e9 | app.agent.nodes.recall_value:recall_value:39 - 召回的字段取值：[]
+2026-05-18 13:46:24.130 | INFO     | request_id - bc1cf9bd-931d-4616-acd4-c4aaac1379e9 | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:113 - 合并检索信息完成:表信息['fact_order', 'dim_region']，指标信息['GMV', 'AOV']
+2026-05-18 13:46:25.992 | INFO     | request_id - bc1cf9bd-931d-4616-acd4-c4aaac1379e9 | app.agent.nodes.filter_metric:filter_metric:37 - 过滤后的表信息：['GMV']
+2026-05-18 13:46:28.529 | INFO     | request_id - bc1cf9bd-931d-4616-acd4-c4aaac1379e9 | app.agent.nodes.filter_table:filter_table:45 - 过滤后的表信息：['fact_order', 'dim_region']
+2026-05-18 13:46:28.549 | INFO     | request_id - bc1cf9bd-931d-4616-acd4-c4aaac1379e9 | app.agent.nodes.add_extra_context:add_extra_context:30 - 额外上下文信息：数据库信息-{'dialect': 'mysql', 'version': '8.0.46'} 日期信息-{'date': '2026-05-18', 'weekday': 'Monday', 'quarter': 'Q2'}
+2026-05-18 13:46:30.303 | INFO     | request_id - bc1cf9bd-931d-4616-acd4-c4aaac1379e9 | app.agent.nodes.generate_sql:generate_sql:37 - 生成的SQL: SELECT d.region_name AS 地区, SUM(f.order_amount) AS 销售总额
+FROM fact_order f
+JOIN dim_region d ON f.region_id = d.region_id
+GROUP BY d.region_name
+2026-05-18 13:46:30.309 | INFO     | request_id - bc1cf9bd-931d-4616-acd4-c4aaac1379e9 | app.agent.nodes.validate_sql:validate_sql:20 - SQL验证成功: SELECT d.region_name AS 地区, SUM(f.order_amount) AS 销售总额
+FROM fact_order f
+JOIN dim_region d ON f.region_id = d.region_id
+GROUP BY d.region_name
+2026-05-18 13:46:30.316 | INFO     | request_id - bc1cf9bd-931d-4616-acd4-c4aaac1379e9 | app.agent.nodes.execute_sql:execute_sql:20 - 执行SQL结果: [{'地区': '华南', '销售总额': 70202.0}, {'地区': '华东', '销售总额': 107373.0}, {'地区': '华北', '销售总额': 41099.5}, {'地区': '西南', '销售总额': 31528.0}, {'地区': '华中', '销售总额': 28957.0}]
+2026-05-18 13:47:46.888 | INFO     | request_id - 556036e2-1154-452d-901c-003bf5092d59 | app.agent.nodes.extract_keywords:extract_keywords:38 - 提取的关键词为：['统计', '统计各地区的销售总额 ', '地区', '销售总额']
+2026-05-18 13:47:51.235 | INFO     | request_id - 556036e2-1154-452d-901c-003bf5092d59 | app.agent.nodes.recall_column:recall_column:43 - 找到的字段信息：['fact_order.order_amount', 'fact_order.order_quantity', 'dim_region.region_name', 'dim_region.province', 'dim_region.country']
+2026-05-18 13:47:51.832 | INFO     | request_id - 556036e2-1154-452d-901c-003bf5092d59 | app.agent.nodes.recall_metric:recall_metric:43 - 找到的指标信息：['GMV', 'AOV']
+2026-05-18 13:47:54.546 | INFO     | request_id - 556036e2-1154-452d-901c-003bf5092d59 | app.agent.nodes.recall_value:recall_value:39 - 召回的字段取值：[]
+2026-05-18 13:47:54.610 | INFO     | request_id - 556036e2-1154-452d-901c-003bf5092d59 | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:113 - 合并检索信息完成:表信息['fact_order', 'dim_region']，指标信息['GMV', 'AOV']
+2026-05-18 13:47:56.220 | INFO     | request_id - 556036e2-1154-452d-901c-003bf5092d59 | app.agent.nodes.filter_metric:filter_metric:37 - 过滤后的表信息：['GMV']
+2026-05-18 13:47:57.151 | INFO     | request_id - 556036e2-1154-452d-901c-003bf5092d59 | app.agent.nodes.filter_table:filter_table:45 - 过滤后的表信息：['fact_order', 'dim_region']
+2026-05-18 13:47:57.182 | INFO     | request_id - 556036e2-1154-452d-901c-003bf5092d59 | app.agent.nodes.add_extra_context:add_extra_context:30 - 额外上下文信息：数据库信息-{'dialect': 'mysql', 'version': '8.0.46'} 日期信息-{'date': '2026-05-18', 'weekday': 'Monday', 'quarter': 'Q2'}
+2026-05-18 13:48:03.587 | INFO     | request_id - 556036e2-1154-452d-901c-003bf5092d59 | app.agent.nodes.generate_sql:generate_sql:37 - 生成的SQL: SELECT d.region_name, SUM(f.order_amount) AS total_sales FROM fact_order f JOIN dim_region d ON f.region_id = d.region_id GROUP BY d.region_name
+2026-05-18 13:48:03.593 | INFO     | request_id - 556036e2-1154-452d-901c-003bf5092d59 | app.agent.nodes.validate_sql:validate_sql:20 - SQL验证成功: SELECT d.region_name, SUM(f.order_amount) AS total_sales FROM fact_order f JOIN dim_region d ON f.region_id = d.region_id GROUP BY d.region_name
+2026-05-18 13:48:03.601 | INFO     | request_id - 556036e2-1154-452d-901c-003bf5092d59 | app.agent.nodes.execute_sql:execute_sql:21 - 执行SQL结果: [{'region_name': '华南', 'total_sales': 70202.0}, {'region_name': '华东', 'total_sales': 107373.0}, {'region_name': '华北', 'total_sales': 41099.5}, {'region_name': '西南', 'total_sales': 31528.0}, {'region_name': '华中', 'total_sales': 28957.0}]
+2026-05-18 13:49:56.223 | INFO     | request_id - c3bb4591-61ab-491f-a021-eb89f471685c | app.agent.nodes.extract_keywords:extract_keywords:38 - 提取的关键词为：['销售总额', '统计各地区的销售总额', '统计', '地区']
+2026-05-18 13:50:01.756 | INFO     | request_id - c3bb4591-61ab-491f-a021-eb89f471685c | app.agent.nodes.recall_column:recall_column:43 - 找到的字段信息：['fact_order.order_amount', 'fact_order.order_quantity', 'dim_region.region_name', 'dim_region.province', 'dim_region.country']
+2026-05-18 13:50:02.216 | INFO     | request_id - c3bb4591-61ab-491f-a021-eb89f471685c | app.agent.nodes.recall_metric:recall_metric:43 - 找到的指标信息：['GMV', 'AOV']
+2026-05-18 13:50:24.874 | INFO     | request_id - c3bb4591-61ab-491f-a021-eb89f471685c | app.agent.nodes.recall_value:recall_value:39 - 召回的字段取值：[]
+2026-05-18 13:50:24.927 | INFO     | request_id - c3bb4591-61ab-491f-a021-eb89f471685c | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:113 - 合并检索信息完成:表信息['fact_order', 'dim_region']，指标信息['GMV', 'AOV']
+2026-05-18 13:50:27.083 | INFO     | request_id - c3bb4591-61ab-491f-a021-eb89f471685c | app.agent.nodes.filter_metric:filter_metric:37 - 过滤后的表信息：['GMV']
+2026-05-18 13:50:27.518 | INFO     | request_id - c3bb4591-61ab-491f-a021-eb89f471685c | app.agent.nodes.filter_table:filter_table:45 - 过滤后的表信息：['fact_order', 'dim_region']
+2026-05-18 13:50:27.535 | INFO     | request_id - c3bb4591-61ab-491f-a021-eb89f471685c | app.agent.nodes.add_extra_context:add_extra_context:30 - 额外上下文信息：数据库信息-{'dialect': 'mysql', 'version': '8.0.46'} 日期信息-{'date': '2026-05-18', 'weekday': 'Monday', 'quarter': 'Q2'}
+2026-05-18 13:50:29.676 | INFO     | request_id - c3bb4591-61ab-491f-a021-eb89f471685c | app.agent.nodes.generate_sql:generate_sql:37 - 生成的SQL: SELECT d.region_name, SUM(f.order_amount) AS 销售总额
+FROM fact_order f
+JOIN dim_region d ON f.region_id = d.region_id
+GROUP BY d.region_name
+2026-05-18 13:50:29.681 | INFO     | request_id - c3bb4591-61ab-491f-a021-eb89f471685c | app.agent.nodes.validate_sql:validate_sql:20 - SQL验证成功: SELECT d.region_name, SUM(f.order_amount) AS 销售总额
+FROM fact_order f
+JOIN dim_region d ON f.region_id = d.region_id
+GROUP BY d.region_name
+2026-05-18 13:50:29.686 | INFO     | request_id - c3bb4591-61ab-491f-a021-eb89f471685c | app.agent.nodes.execute_sql:execute_sql:21 - 执行SQL结果: [{'region_name': '华南', '销售总额': 70202.0}, {'region_name': '华东', '销售总额': 107373.0}, {'region_name': '华北', '销售总额': 41099.5}, {'region_name': '西南', '销售总额': 31528.0}, {'region_name': '华中', '销售总额': 28957.0}]
